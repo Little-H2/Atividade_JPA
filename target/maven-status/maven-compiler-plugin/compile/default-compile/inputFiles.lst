@@ -1,0 +1,13 @@
+C:\jpa-example\src\main\java\dao\interfaces\Dao.java
+C:\jpa-example\src\main\java\dao\ClientDao.java
+C:\jpa-example\src\main\java\models\Product.java
+C:\jpa-example\src\main\java\dao\GenericDao.java
+C:\jpa-example\src\main\java\ExportStrategy.java
+C:\jpa-example\src\main\java\dao\interfaces\IClientDao.java
+C:\jpa-example\src\main\java\dao\ProductDao.java
+C:\jpa-example\src\main\java\JsonExportStrategy.java
+C:\jpa-example\src\main\java\utils\JPAUtil.java
+C:\jpa-example\src\main\java\CsvExportStrategy.java
+C:\jpa-example\src\main\java\DataExporter.java
+C:\jpa-example\src\main\java\models\Client.java
+C:\jpa-example\src\main\java\Main.java
